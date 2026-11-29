@@ -794,7 +794,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1333853270
 RectTransform:
   m_ObjectHideFlags: 0
@@ -866,7 +866,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoadingPanel
   spinner: {fileID: 138661868}
-  speed: 150
+  speed: 80
   canvasGroup: {fileID: 1333853274}
   fadeDuration: 0.5
 --- !u!225 &1333853274

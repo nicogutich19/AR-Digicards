@@ -15,5 +15,4 @@ public class FlowSceneManager : MonoBehaviour
     {
         SceneManager.LoadScene(mainSceneName);
     }
-
 }
