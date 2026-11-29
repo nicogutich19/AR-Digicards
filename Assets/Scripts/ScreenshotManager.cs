@@ -11,7 +11,7 @@ public class ScreenshotManager : MonoBehaviour
     private bool isCapturingScreenshot = false;
     private bool isScreenshotCaptured = false;
 
-    private bool isPNGConversionDone = false;
+    private bool isPNGConversionSuccessful = false;
 
     private Texture2D capturedTexture;
     private int capturedTextureWidth;
@@ -68,11 +68,22 @@ public class ScreenshotManager : MonoBehaviour
 
     private void GettingPNGConversion()
     {
+        if (capturedTexture == null)
+        {
+            Debug.LogError("No se puede convertir a PNG porque la textura capturada es nula.");
+            return;
+        }
+
+        if (capturedTexture.isReadable == false)
+        {
+            Debug.LogError("La textura capturada no es legible. No se puede convertir a PNG.");
+            return;
+        }
         capturedPNGData = ImageConversion.EncodeToPNG(capturedTexture);
-        PNGConversionCompiled();
+        ValidatePNGConversion();
     }
 
-    private void PNGConversionCompiled()
+    private void ValidatePNGConversion()
     {
         if (capturedPNGData == null)
         {
@@ -85,7 +96,7 @@ public class ScreenshotManager : MonoBehaviour
             Debug.LogError("Producto de conversion PNG vacío.");
             return;
         }
-        isPNGConversionDone = true;
+        isPNGConversionSuccessful = true;
         Debug.Log($"La captura de pantalla se ha convertido a PNG correctamente. Tamaño del archivo: {capturedPNGData.Length} bytes.");
     }
 
