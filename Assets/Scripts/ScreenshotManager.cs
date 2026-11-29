@@ -1,5 +1,7 @@
 using UnityEngine;
 using System.Collections;
+using System.IO;
+using System;
 
 public class ScreenshotManager : MonoBehaviour
 {
@@ -9,9 +11,13 @@ public class ScreenshotManager : MonoBehaviour
     private bool isCapturingScreenshot = false;
     private bool isScreenshotCaptured = false;
 
+    private bool isPNGConversionDone = false;
+
     private Texture2D capturedTexture;
     private int capturedTextureWidth;
     private int capturedTextureHeight;
+
+    private byte[] capturedPNGData;
 
     public void RequestScreenshotCapture()
     {
@@ -60,6 +66,29 @@ public class ScreenshotManager : MonoBehaviour
         ShowTextureResolution();
     }
 
+    private void GettingPNGConversion()
+    {
+        capturedPNGData = ImageConversion.EncodeToPNG(capturedTexture);
+        PNGConversionCompiled();
+    }
+
+    private void PNGConversionCompiled()
+    {
+        if (capturedPNGData == null)
+        {
+            Debug.LogError("Producto de conversion PNG nulo o vacío.");
+            return;
+        }
+
+        if (capturedPNGData.Length == 0)
+        {
+            Debug.LogError("Producto de conversion PNG vacío.");
+            return;
+        }
+        isPNGConversionDone = true;
+        Debug.Log($"La captura de pantalla se ha convertido a PNG correctamente. Tamaño del archivo: {capturedPNGData.Length} bytes.");
+    }
+
     private void ShowTextureResolution()
     {
         if (capturedTextureWidth > 0 && capturedTextureHeight > 0)
@@ -71,6 +100,7 @@ public class ScreenshotManager : MonoBehaviour
             Debug.LogWarning("No se ha capturado ninguna textura para mostrar su resolución.");
             return;
         }
+        GettingPNGConversion();
     }
 
     private IEnumerator CaptureScreenshotRoutine()
