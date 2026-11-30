@@ -8,6 +8,7 @@ public class ScreenshotManager : MonoBehaviour
 {
     [SerializeField] private Canvas arExpCanvas;
     [SerializeField] private Canvas captureBrandCanvas;
+    [SerializeField] private ShareManager shareManager;
 
     private bool isCapturingScreenshot = false;
     private bool wasScreenshotCaptured = false;
@@ -156,6 +157,7 @@ public class ScreenshotManager : MonoBehaviour
             isPngFileSaved = false;
             Debug.LogError($"Error al guardar el archivo PNG: {ex.Message}");
         }
+        shareManager.ShareImage(filePath);
     }
 
     private void ShowTextureResolution()
