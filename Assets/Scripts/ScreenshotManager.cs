@@ -1,6 +1,5 @@
 using System;
 using System.Collections;
-using System.Data.Common;
 using System.IO;
 using UnityEngine;
 
@@ -26,9 +25,9 @@ public class ScreenshotManager : MonoBehaviour
     public void RequestScreenshotCapture()
     {
 
-        if (this.arExpCanvas == null || this.captureBrandCanvas == null)
+        if (this.arExpCanvas == null || this.captureBrandCanvas == null || this.shareManager == null)
         {
-            Debug.LogError("Uno o ambos canvas no han sido asignados.");
+            Debug.LogError("Uno o ambos canvas o el ShareManager no han sido asignados.");
             return;
         }
 
@@ -183,7 +182,9 @@ public class ScreenshotManager : MonoBehaviour
         {
             arExpCanvas.enabled = false;
             captureBrandCanvas.enabled = true;
+
             yield return new WaitForEndOfFrame();
+
             capturedTexture = ScreenCapture.CaptureScreenshotAsTexture();
             TextureIsCaptured();
         }
@@ -193,8 +194,23 @@ public class ScreenshotManager : MonoBehaviour
             arExpCanvas.enabled = previousArExpCanvasEnabled;
             captureBrandCanvas.enabled = previousCaptureBrandCanvasEnabled;
             isCapturingScreenshot = false;
-            Destroy(capturedTexture);
-            capturedTexture = null;
+
+            if (capturedTexture != null)
+            {
+                Destroy(capturedTexture);
+
+                capturedTexture = null;
+            }
+
+        }
+
+        if (isPngFileSaved && !string.IsNullOrWhiteSpace(capturedPNGFilePath))
+        {
+            shareManager.ShareImage(capturedPNGFilePath);
+        }
+        else
+        {
+            Debug.LogWarning("No se puede compartir la imagen porque el archivo PNG no se guardó correctamente.");
         }
     }
 }
