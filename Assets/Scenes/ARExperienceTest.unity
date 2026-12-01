@@ -298,6 +298,30 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &558391406 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5623582775623303332, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+  m_PrefabInstance: {fileID: 2141595066}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &558391408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 558391406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4802c33d300ba33448bca37893e77889, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Mariposas
+  mariposas:
+  - {fileID: 2141595075}
+  - {fileID: 2141595074}
+  - {fileID: 2141595073}
+  - {fileID: 2141595072}
+  - {fileID: 2141595071}
+  - {fileID: 2141595070}
 --- !u!1 &711329818
 GameObject:
   m_ObjectHideFlags: 0
@@ -613,34 +637,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2141595069}
     - target: {fileID: 419461554850288258, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
-      propertyPath: mariposas.Array.size
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 419461554850288258, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
-      propertyPath: 'mariposas.Array.data[0]'
+      propertyPath: mariposasScript
       value: 
-      objectReference: {fileID: 2141595075}
-    - target: {fileID: 419461554850288258, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
-      propertyPath: 'mariposas.Array.data[1]'
-      value: 
-      objectReference: {fileID: 2141595074}
-    - target: {fileID: 419461554850288258, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
-      propertyPath: 'mariposas.Array.data[2]'
-      value: 
-      objectReference: {fileID: 2141595073}
-    - target: {fileID: 419461554850288258, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
-      propertyPath: 'mariposas.Array.data[3]'
-      value: 
-      objectReference: {fileID: 2141595072}
-    - target: {fileID: 419461554850288258, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
-      propertyPath: 'mariposas.Array.data[4]'
-      value: 
-      objectReference: {fileID: 2141595071}
-    - target: {fileID: 419461554850288258, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
-      propertyPath: 'mariposas.Array.data[5]'
-      value: 
-      objectReference: {fileID: 2141595070}
-    - target: {fileID: 4009455261247018117, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
+      objectReference: {fileID: 558391408}
+    - target: {fileID: 2110398866260058995, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
       propertyPath: sceneCamera
       value: 
       objectReference: {fileID: 2011127612}
@@ -691,43 +691,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4434374530254882189, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
-      insertIndex: 1
-      addedObject: {fileID: 1152903901}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
 --- !u!114 &1152903899 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 419461554850288258, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
   m_PrefabInstance: {fileID: 1152903898}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1152903900}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 80303adafcd899e4997247e75265ee77, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EventOne
---- !u!1 &1152903900 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4434374530254882189, guid: 42e2c4af165f9234b8e65c726a60ba69, type: 3}
-  m_PrefabInstance: {fileID: 1152903898}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1152903901
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1152903900}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6e66039d3e75d0248b8b4822d96c190f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InteractiveTouch_Actualizado
-  sceneCamera: {fileID: 2011127612}
-  rotationSpeed: 0.1
-  minScaleFactor: 0.5
-  maxScaleFactor: 2
 --- !u!1 &1333853269
 GameObject:
   m_ObjectHideFlags: 0
@@ -1208,6 +1184,174 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2013052422 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6807386602430924510, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+  m_PrefabInstance: {fileID: 2141595066}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2013052424 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9008042296483809077, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+  m_PrefabInstance: {fileID: 2141595066}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013052422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+--- !u!114 &2013052426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013052422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 2013052424}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: imageTarget
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 2013052424}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &2013052427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013052422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 2013052424}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: imageTarget
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 2013052424}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &2013052428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013052422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 2013052424}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: imageTarget
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 2013052424}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &2013052429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013052422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 2013052424}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: imageTarget
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 2013052424}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &2013052430
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013052422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 2013052424}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: imageTarget
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 2013052424}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &2013052431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013052422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 2013052424}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: imageTarget
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 2013052424}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &2013052432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013052422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 2013052424}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: imageTarget
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 2013052424}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &2013052433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013052422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 2013052424}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: imageTarget
+  mDatasetName: 
+  mCastedBehaviour: {fileID: 2013052424}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!1 &2070660849
 GameObject:
   m_ObjectHideFlags: 0
@@ -1413,10 +1557,42 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 9008042296483809077, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      propertyPath: mPreview
+      value: 
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 5829332247590171341, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6807386602430924510, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2013052427}
+    - targetCorrespondingSourceObject: {fileID: 6807386602430924510, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2013052426}
+    - targetCorrespondingSourceObject: {fileID: 6807386602430924510, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2013052433}
+    - targetCorrespondingSourceObject: {fileID: 6807386602430924510, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2013052432}
+    - targetCorrespondingSourceObject: {fileID: 6807386602430924510, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2013052431}
+    - targetCorrespondingSourceObject: {fileID: 6807386602430924510, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2013052430}
+    - targetCorrespondingSourceObject: {fileID: 6807386602430924510, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2013052429}
+    - targetCorrespondingSourceObject: {fileID: 6807386602430924510, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2013052428}
+    - targetCorrespondingSourceObject: {fileID: 5623582775623303332, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 558391408}
   m_SourcePrefab: {fileID: 100100000, guid: e71710ec7ec12a140a6739ca1bee47c3, type: 3}
 --- !u!1 &2141595067 stripped
 GameObject:

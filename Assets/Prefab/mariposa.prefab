@@ -461,14 +461,14 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
   m_LocalPosition: {x: -0.452, y: 0.30000004, z: 0}
-  m_LocalScale: {x: 0.07, y: 0.06999999, z: 0.07000001}
+  m_LocalScale: {x: 0.035, y: 0.035, z: 0.035}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 5836593812645861070}
   - {fileID: 7151182952342925559}
   - {fileID: 4147000785014625300}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 90}
 --- !u!135 &6345370998244042689
 SphereCollider:
   m_ObjectHideFlags: 0

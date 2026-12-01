@@ -3,7 +3,6 @@ using System.Collections.Generic;
 
 public class Mariposas : MonoBehaviour
 {
-    public Camera sceneCamera;
     public List<GameObject> mariposas;
 
     void Start()
@@ -13,20 +12,20 @@ public class Mariposas : MonoBehaviour
             Debug.LogWarning("No se han asignado mariposas en el inspector.");
             return;
         }
-        InvokeRepeating("MovimientoAleatorio", 0f, 2f);
     }
-    void MovimientoAleatorio()
+    public void MovimientoAleatorio()
     {
-        foreach (var mariposa in mariposas)
+        foreach (GameObject mariposa in mariposas)
         {
-            lock (mariposa)
+            if (mariposa != null)
             {
-                Vector3 randomPosition = new Vector3(
-                    Random.Range(-5f, 5f),
-                    Random.Range(-5f, 5f),
-                    Random.Range(-5f, 5f)
+                Vector3 nuevaPosicion = new Vector3(
+                    Random.Range(-1f, 1f),
+                    0f,
+                    Random.Range(-1f, 1f)
                 );
-                mariposa.transform.position = randomPosition;
+                mariposa.transform.position = nuevaPosicion;
+                return;
             }
         }
     }
