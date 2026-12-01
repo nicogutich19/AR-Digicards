@@ -157,7 +157,7 @@ public class ScreenshotManager : MonoBehaviour
             isPngFileSaved = false;
             Debug.LogError($"Error al guardar el archivo PNG: {ex.Message}");
         }
-        shareManager.ShareImage(filePath);
+
     }
 
     private void ShowTextureResolution()

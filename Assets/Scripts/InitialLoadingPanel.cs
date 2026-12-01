@@ -13,7 +13,6 @@ public class InitialLoadingPanel : UIPanel
     private void Start()
     {
         StartCoroutine(ShowThenFadeRoutine());
-
     }
 
     public void FadeOutAndClose()
