@@ -393,6 +393,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 951826822}
+    - target: {fileID: 991023524343711702, guid: 0b89e586fc688da41ba3fc64bc242e74, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2008786294726925220, guid: 0b89e586fc688da41ba3fc64bc242e74, type: 3}
       propertyPath: m_Name
       value: MainMenu
