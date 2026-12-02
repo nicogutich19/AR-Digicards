@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using System.Collections.Generic;
 
 public class EventOne : MonoBehaviour
@@ -33,5 +34,9 @@ public class EventOne : MonoBehaviour
     public void IniciarSecuencia()
     {
         mariposasScript.MovimientoAleatorio();
+    }
+    public void PuntosAlcanzados()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 }

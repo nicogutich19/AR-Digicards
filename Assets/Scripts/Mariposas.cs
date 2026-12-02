@@ -1,18 +1,13 @@
 using UnityEngine;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 
 public class Mariposas : MonoBehaviour
 {
     public List<GameObject> mariposas;
+    float velocidad = 0.5f;
+    int puntos = 0;
 
-    void Start()
-    {
-        if (mariposas == null || mariposas.Count == 0)
-        {
-            Debug.LogWarning("No se han asignado mariposas en el inspector.");
-            return;
-        }
-    }
     public void MovimientoAleatorio()
     {
         foreach (GameObject mariposa in mariposas)
@@ -27,6 +22,17 @@ public class Mariposas : MonoBehaviour
                 mariposa.transform.position = nuevaPosicion;
                 return;
             }
+        }
+    }
+    public void AumentarPuntos()
+    {
+        if (puntos < 6)
+        {
+            puntos++;
+        }
+        else if (puntos >= 6)
+        {
+            EventOne.Instance.PuntosAlcanzados();
         }
     }
 }
