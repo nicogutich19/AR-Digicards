@@ -131,7 +131,7 @@ TextureImporter:
         width: 143
         height: 170
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -170,10 +170,10 @@ TextureImporter:
       name: interfazDeScaner_10
       rect:
         serializedVersion: 2
-        x: 236
-        y: 873
-        width: 618
-        height: 168
+        x: 200
+        y: 829
+        width: 691
+        height: 262
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -228,28 +228,6 @@ TextureImporter:
       bones: []
       spriteID: 134f187b5c2cb154bbe8715d1c3d4216
       internalID: -1107663546
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: interfazDeScaner_3
-      rect:
-        serializedVersion: 2
-        x: 322
-        y: 142
-        width: 446
-        height: 134
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a41c00d0514af9544a1569f066190158
-      internalID: 123243365
       vertices: []
       indices: 
       edges: []
