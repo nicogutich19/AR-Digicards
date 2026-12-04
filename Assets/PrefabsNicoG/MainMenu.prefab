@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5467777030127055392}
   - component: {fileID: 2943079956470400802}
   - component: {fileID: 6218766685164492225}
-  - component: {fileID: 2116187986140886492}
+  - component: {fileID: 6394709285649548827}
   m_Layer: 5
   m_Name: InitialLoadingPanel
   m_TagString: Untagged
@@ -68,7 +68,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: e8f730687c7f9ca458db1ac60616f695, type: 3}
+  m_Sprite: {fileID: 142660660, guid: f28ab1c436932ac408c13fe72feb35cd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -90,7 +90,7 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
---- !u!114 &2116187986140886492
+--- !u!114 &6394709285649548827
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -99,7 +99,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 991023524343711702}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ae97a1ac52960549b9e9d7856f77f0b, type: 3}
+  m_Script: {fileID: 11500000, guid: 9004b84a41b046248ac926c48ec535cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InitialLoadingPanel
   canvasGroup: {fileID: 6218766685164492225}
@@ -109,7 +109,7 @@ MonoBehaviour:
   lightingFadeOutDuration: 0.65
   lightingPauseDuration: 0.15
   fadeDuration: 0.8
-  displayDuration: 2
+  displayDuration: 1.8
   minLightingAlpha: 0.2
   maxLightingAlpha: 1
 --- !u!1 &2008786294726925220
@@ -282,7 +282,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1263087721, guid: bdfb75032cea501438b04e318fc989af, type: 3}
+  m_Sprite: {fileID: 2131207702, guid: 6e4154999c7632c4f8a683fb00ebb6a1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -450,7 +450,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1193796befb6fb54aaf6d15b22da8994, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 52b4b8394c5b0734393012fa742d6c00, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -525,7 +525,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1193796befb6fb54aaf6d15b22da8994, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 52b4b8394c5b0734393012fa742d6c00, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -600,7 +600,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1153332468, guid: 96b683ae1bfe7c84986239ace7d18c51, type: 3}
+  m_Sprite: {fileID: 1303521214, guid: 0fb310bdc759e454d999a79b6e926a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -675,7 +675,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1819566214, guid: 96b683ae1bfe7c84986239ace7d18c51, type: 3}
+  m_Sprite: {fileID: -528582827, guid: 0fb310bdc759e454d999a79b6e926a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -754,7 +754,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 807f939586d33e147b3ba4e4fab259f2, type: 3}
+  m_Sprite: {fileID: -1685499704, guid: 82fec7ed602698440a2a48a516e57ca3, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -867,7 +867,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1641865582, guid: bd5c1c1bf98da4a4eaa9e989572cf6a4, type: 3}
+  m_Sprite: {fileID: 1705953591, guid: be6a6f8209d98254c984e7d452006c02, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -954,7 +954,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1447623830, guid: 96b683ae1bfe7c84986239ace7d18c51, type: 3}
+  m_Sprite: {fileID: -859516787, guid: 0fb310bdc759e454d999a79b6e926a75, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
