@@ -68,7 +68,7 @@ public class InitialLoadingPanel : UIPanel
 
         if (lightingOrbCanvasGroup == null)
         {
-            Debug.LogWarning("El apartadod de lightingOrbCanvasGroup no ha sido asignad.");
+            Debug.LogWarning("El apartado de lightingOrbCanvasGroup no ha sido asignad.");
             return;
         }
 
