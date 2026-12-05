@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4908240276788761101}
-  - component: {fileID: 2110398866260058995}
+  - component: {fileID: 6735385926699388540}
   - component: {fileID: 419461554850288258}
   m_Layer: 0
   m_Name: Manager
@@ -27,13 +27,13 @@ Transform:
   m_GameObject: {fileID: 4434374530254882189}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 562.74036, y: -0.00001, z: -113.81824}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2110398866260058995
+--- !u!114 &6735385926699388540
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -42,13 +42,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4434374530254882189}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6e66039d3e75d0248b8b4822d96c190f, type: 3}
+  m_Script: {fileID: 11500000, guid: 4be47853f557ccd48951b31846685499, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InteractiveTouch_Actualizado
+  m_EditorClassIdentifier: Assembly-CSharp::InteractiveTouch
   sceneCamera: {fileID: 0}
-  rotationSpeed: 0.1
-  minScaleFactor: 0.5
-  maxScaleFactor: 2
+  scriptMariposas: {fileID: 0}
 --- !u!114 &419461554850288258
 MonoBehaviour:
   m_ObjectHideFlags: 0

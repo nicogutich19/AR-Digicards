@@ -1,11 +1,13 @@
 using UnityEngine;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 
 public class Mariposas : MonoBehaviour
 {
     public List<GameObject> mariposas;
-    float velocidad = 0.5f;
+
+    public float velocidad = 0.5f;
+    public float distancia = 1f;
+
     int puntos = 0;
 
     public void MovimientoAleatorio()
@@ -15,15 +17,20 @@ public class Mariposas : MonoBehaviour
             if (mariposa != null)
             {
                 Vector3 nuevaPosicion = new Vector3(
-                    Random.Range(-1f, 1f),
-                    0f,
-                    Random.Range(-1f, 1f)
+                    Random.Range(-distancia, distancia),
+                    mariposa.transform.position.y,
+                    Random.Range(-distancia, distancia)
                 );
-                mariposa.transform.position = nuevaPosicion;
-                return;
+
+                mariposa.transform.position = Vector3.MoveTowards(
+                    mariposa.transform.position,
+                    nuevaPosicion,
+                    velocidad * Time.deltaTime
+                );
             }
         }
     }
+
     public void AumentarPuntos()
     {
         if (puntos < 6)
