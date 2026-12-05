@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: c03a7537cdebfdd4eb10e09a94eb83ad
+guid: 5fd2673041e29b6428879458d812e304
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -43,7 +43,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -121,12 +121,34 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: botonVolver_8
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 239
+        width: 1881
+        height: 1881
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0a85047ba6906d45afe3ee21facc9f1
+      internalID: 2036467010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 0e1f405c3d4977e44a2d93cbb8feec02
     internalID: 0
     vertices: []
     indices: 
@@ -134,8 +156,33 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
-    nameFileIdTable: {}
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      botonVolver_0: 1487964855
+      botonVolver_1: -1217398941
+      botonVolver_10: 312395550
+      botonVolver_11: 267306782
+      botonVolver_12: 1686723388
+      botonVolver_13: 1186173204
+      botonVolver_14: 434683130
+      botonVolver_15: -107048784
+      botonVolver_16: 207368963
+      botonVolver_17: -969693124
+      botonVolver_18: -1729946408
+      botonVolver_19: 876815876
+      botonVolver_2: -1323828086
+      botonVolver_20: -1892963329
+      botonVolver_21: 774688940
+      botonVolver_22: -973875054
+      botonVolver_3: 1120552891
+      botonVolver_4: 1586366890
+      botonVolver_5: -1236673658
+      botonVolver_6: 2141279599
+      botonVolver_7: -294756461
+      botonVolver_8: 2036467010
+      botonVolver_9: -1805938486
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

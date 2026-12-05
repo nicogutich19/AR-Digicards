@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 96b683ae1bfe7c84986239ace7d18c51
+guid: 0fb310bdc759e454d999a79b6e926a75
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -126,10 +126,10 @@ TextureImporter:
       name: interfazPrincipal_0
       rect:
         serializedVersion: 2
-        x: 53
-        y: 1704
-        width: 159
-        height: 100
+        x: 54
+        y: 1707
+        width: 157
+        height: 93
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -138,8 +138,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f7220e5e84d2f5744aeed521c4103765
-      internalID: -1054258605
+      spriteID: 6b90072f41e2f7544b3b325845634e75
+      internalID: -704407606
       vertices: []
       indices: 
       edges: []
@@ -160,8 +160,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5aeb705bb62492d4cab6067922b420af
-      internalID: 1153332468
+      spriteID: 74e5f229ba9d85842ae21a9949d6662b
+      internalID: 1303521214
       vertices: []
       indices: 
       edges: []
@@ -172,8 +172,8 @@ TextureImporter:
         serializedVersion: 2
         x: 80
         y: 1280
-        width: 920
-        height: 140
+        width: 918
+        height: 138
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -182,8 +182,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 09443656651d3234a86561c026cd65f8
-      internalID: 1447623830
+      spriteID: 23457b34a7e311d4a9e9fc1df2ced0a3
+      internalID: -859516787
       vertices: []
       indices: 
       edges: []
@@ -192,10 +192,10 @@ TextureImporter:
       name: interfazPrincipal_22
       rect:
         serializedVersion: 2
-        x: 94
-        y: 371
-        width: 888
-        height: 733
+        x: 93
+        y: 368
+        width: 890
+        height: 725
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -204,8 +204,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ce138a8331872e148b1809295ad756eb
-      internalID: -1819566214
+      spriteID: 55bc9ffae846d65458c98392b834e365
+      internalID: -528582827
       vertices: []
       indices: 
       edges: []
@@ -214,10 +214,10 @@ TextureImporter:
       name: interfazPrincipal_24
       rect:
         serializedVersion: 2
-        x: 815
-        y: 100
-        width: 166
-        height: 105
+        x: 819
+        y: 104
+        width: 158
+        height: 99
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -226,8 +226,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a6be704990344ba43ac399f7173fe8b7
-      internalID: -1988159059
+      spriteID: 660afa5acc9ddff4bb6c348ed5680ae5
+      internalID: -376014832
       vertices: []
       indices: 
       edges: []
@@ -236,7 +236,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: dd983f2a25e73a24db1c48613779a7ad
+    spriteID: 1046fee4f536bde49a7a06c48ee597b7
     internalID: 0
     vertices: []
     indices: 
@@ -248,32 +248,32 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      interfazPrincipal_0: -1054258605
-      interfazPrincipal_1: -1833012176
-      interfazPrincipal_10: -1789924273
-      interfazPrincipal_11: 1447623830
-      interfazPrincipal_12: 56819544
-      interfazPrincipal_13: 485893044
-      interfazPrincipal_14: 1078676805
-      interfazPrincipal_15: -1713896521
-      interfazPrincipal_16: -876593395
-      interfazPrincipal_17: -863069654
-      interfazPrincipal_18: -1012870705
-      interfazPrincipal_19: -1845819421
-      interfazPrincipal_2: 1153332468
-      interfazPrincipal_20: -181336021
-      interfazPrincipal_21: 678463633
-      interfazPrincipal_22: -1819566214
-      interfazPrincipal_23: 654557491
-      interfazPrincipal_24: -1988159059
-      interfazPrincipal_25: -2082479820
-      interfazPrincipal_3: 941577239
-      interfazPrincipal_4: 1390549894
-      interfazPrincipal_5: 624416612
-      interfazPrincipal_6: 1624305159
-      interfazPrincipal_7: 1478967073
-      interfazPrincipal_8: -1285610231
-      interfazPrincipal_9: 1371197152
+      interfazPrincipal_0: -704407606
+      interfazPrincipal_1: -148577934
+      interfazPrincipal_10: 1984242954
+      interfazPrincipal_11: -859516787
+      interfazPrincipal_12: -1907869780
+      interfazPrincipal_13: 981997111
+      interfazPrincipal_14: 16585823
+      interfazPrincipal_15: 343911608
+      interfazPrincipal_16: 1761174995
+      interfazPrincipal_17: 656538301
+      interfazPrincipal_18: -1491709360
+      interfazPrincipal_19: -492664932
+      interfazPrincipal_2: 1303521214
+      interfazPrincipal_20: -1540955675
+      interfazPrincipal_21: 353269767
+      interfazPrincipal_22: -528582827
+      interfazPrincipal_23: 1950716262
+      interfazPrincipal_24: -376014832
+      interfazPrincipal_25: -289848876
+      interfazPrincipal_3: -532052678
+      interfazPrincipal_4: 1598652477
+      interfazPrincipal_5: 1008164462
+      interfazPrincipal_6: -112365093
+      interfazPrincipal_7: 1361996204
+      interfazPrincipal_8: 737558086
+      interfazPrincipal_9: -21940819
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

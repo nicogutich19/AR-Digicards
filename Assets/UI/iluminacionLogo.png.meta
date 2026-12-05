@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: bd5c1c1bf98da4a4eaa9e989572cf6a4
+guid: be6a6f8209d98254c984e7d452006c02
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -138,8 +138,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6da535bfc018807479a4d08a7fcb5826
-      internalID: 1641865582
+      spriteID: 7c9a556c1b3743645af72e07c6464341
+      internalID: 1705953591
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 1f6311254288fbd4fb36f9c6ab44f2b8
+    spriteID: a7e0e7a5c0b23ef43b8fddb45f147b5c
     internalID: 0
     vertices: []
     indices: 
@@ -160,7 +160,7 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      iluminacionLogo_0: 1641865582
+      iluminacionLogo_0: 1705953591
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
